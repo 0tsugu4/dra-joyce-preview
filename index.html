@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>Dra. Joyce | Neurologia para adultos e crianças</title>
+<meta name="description" content="Consulta de neurologia com a Dra. Joyce: enxaqueca, tontura, convulsões, memória, tremores e sono, além de autismo, TDAH, desenvolvimento, linguagem e TOD.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Dra. Joyce | Neurologia para adultos e crianças">
+<meta property="og:description" content="Atendimento acolhedor em neurologia. Agende sua consulta pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<!-- Ao publicar, descomentar com a URL final:
+<link rel="canonical" href="https://DOMINIO/">
+<meta property="og:url" content="https://DOMINIO/">
+<meta property="og:image" content="https://DOMINIO/imagens/og.jpg">
+-->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F5E63'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='32' fill='%23fff' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&family=Source+Sans+3:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&family=Source+Sans+3:wght@400;600&display=swap"></noscript>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Physician","name":"Dra. Joyce","medicalSpecialty":["Neurologic","Pediatric"]}
+</script>
+<style>
+:root{
+  --cor-marca:#0F5E63;      /* verde-azulado profundo */
+  --cor-marca-escura:#0A4549;
+  --cor-marca-suave:#E2EFEC;
+  --cor-cta:#B4532A;        /* terracota, só no agendar */
+  --cor-cta-escura:#94421F;
+  --cor-fundo:#FBF8F3;      /* creme */
+  --cor-infantil:#FBEEE4;
+  --cor-texto:#1F2A2E;
+  --cor-texto-2:#4A5A5E;
+  --cor-borda:#DCE6E3;
+  --raio:18px;
+  --sombra:0 10px 30px -12px rgba(15,94,99,.28);
+  --ease:cubic-bezier(.16,1,.3,1);
+  --fonte-titulo:'Lexend',system-ui,sans-serif;
+  --fonte-texto:'Source Sans 3',system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--cor-fundo);color:var(--cor-texto);font-family:var(--fonte-texto);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--fonte-titulo);line-height:1.2;margin:0 0 .5em;font-weight:600;letter-spacing:-.01em}
+h1{font-size:clamp(2rem,5vw,3.25rem)}
+h2{font-size:clamp(1.6rem,3.4vw,2.4rem)}
+h3{font-size:1.15rem;font-weight:500}
+p{margin:0 0 1em}
+.container{max-width:1120px;margin:0 auto;padding:0 20px}
+.secao{padding:56px 0}
+@media(min-width:768px){.secao{padding:88px 0}}
+.rotulo{display:inline-block;font-family:var(--fonte-titulo);font-size:.85rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--cor-marca);margin-bottom:.75rem}
+.intro{max-width:640px;color:var(--cor-texto-2)}
+:focus-visible{outline:3px solid var(--cor-cta);outline-offset:3px;border-radius:6px}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.75rem 1.4rem;border-radius:999px;font-family:var(--fonte-titulo);font-weight:500;font-size:1rem;text-decoration:none;cursor:pointer;border:2px solid transparent;transition:transform .2s var(--ease),box-shadow .2s var(--ease),background-color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-cta{background:var(--cor-cta);color:#fff;position:relative}
+.btn-cta:hover{background:var(--cor-cta-escura);transform:translateY(-2px);box-shadow:0 12px 24px -10px rgba(180,83,42,.6)}
+.btn-sec{border-color:var(--cor-marca);color:var(--cor-marca)}
+.btn-sec:hover{background:var(--cor-marca-suave);transform:translateY(-2px)}
+.btn-pulso::after{content:"";position:absolute;inset:-2px;border-radius:inherit;border:2px solid var(--cor-cta);opacity:0;animation:pulso 2.8s var(--ease) infinite 1.5s;pointer-events:none}
+@keyframes pulso{0%{opacity:.55;transform:scale(1)}70%,100%{opacity:0;transform:scale(1.18)}}
+
+/* Topo */
+.topo{position:sticky;top:0;z-index:20;background:rgba(251,248,243,.92);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.topo.rolou{border-bottom-color:var(--cor-borda);box-shadow:0 6px 20px -16px rgba(0,0,0,.3)}
+.topo .container{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.marca{display:flex;flex-direction:column;justify-content:center;min-height:44px;text-decoration:none;line-height:1.15}
+.marca strong{font-family:var(--fonte-titulo);font-size:1.2rem;font-weight:600;color:var(--cor-marca)}
+.marca span{font-size:.85rem;color:var(--cor-texto-2)}
+.menu{display:none;gap:4px}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;color:var(--cor-texto-2);font-weight:600;border-radius:999px;transition:color .2s,background-color .2s}
+.menu a:hover{color:var(--cor-marca);background:var(--cor-marca-suave)}
+.topo .btn{min-height:44px;padding:.5rem 1.1rem;font-size:.95rem}
+@media(min-width:900px){.menu{display:flex}}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:40px 0 56px}
+@media(min-width:900px){.hero{padding:72px 0 96px}}
+.hero-grid{display:grid;gap:36px;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.1fr .9fr;gap:56px}.hero-grid .foto{max-width:440px}}
+.hero p.apoio{font-size:1.15rem;color:var(--cor-texto-2);max-width:540px}
+.hero-acoes{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 20px}
+.selos{display:flex;flex-wrap:wrap;gap:8px 18px;padding:0;margin:0;list-style:none;font-size:.95rem;color:var(--cor-texto-2)}
+.selos li{display:flex;align-items:center;gap:6px}
+.selos svg{width:18px;height:18px;color:var(--cor-marca)}
+.foto{position:relative;aspect-ratio:4/5;max-width:300px;width:100%;margin:0 auto;border-radius:200px 200px var(--raio) var(--raio);background:linear-gradient(160deg,#2C8A86 0%,var(--cor-marca) 55%,var(--cor-marca-escura) 100%);display:flex;align-items:flex-end;justify-content:center;padding:24px;color:#fff;font-size:.95rem;text-align:center;box-shadow:var(--sombra)}
+.foto span{background:rgba(0,0,0,.28);padding:6px 12px;border-radius:999px}
+.rede{position:absolute;inset:0;z-index:-1;pointer-events:none;color:var(--cor-marca);opacity:.13}
+.rede svg{position:absolute;width:520px;height:520px;right:-120px;top:-60px}
+.rede .no{animation:flutua 7s ease-in-out infinite}
+.rede .no:nth-of-type(2n){animation-duration:9s;animation-delay:-2s}
+.rede .no:nth-of-type(3n){animation-duration:11s;animation-delay:-4s}
+@keyframes flutua{0%,100%{transform:translate(0,0)}50%{transform:translate(6px,-10px)}}
+
+/* Dois caminhos */
+.caminhos{display:grid;gap:16px;margin-top:-16px}
+@media(min-width:720px){.caminhos{grid-template-columns:1fr 1fr}}
+.caminho{display:flex;gap:16px;align-items:center;padding:22px;border-radius:var(--raio);background:#fff;border:1px solid var(--cor-borda);text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s}
+.caminho:hover{transform:translateY(-4px);box-shadow:var(--sombra);border-color:transparent}
+.caminho .ico{flex:none;width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--cor-marca-suave);color:var(--cor-marca)}
+.caminho.infantil .ico{background:var(--cor-infantil);color:var(--cor-cta-escura)}
+.caminho .ico svg{width:28px;height:28px}
+.caminho strong{display:block;font-family:var(--fonte-titulo);font-weight:500;font-size:1.15rem}
+.caminho small{font-size:.98rem;color:var(--cor-texto-2)}
+.caminho .seta{margin-left:auto;width:22px;height:22px;color:var(--cor-marca);transition:transform .25s var(--ease)}
+.caminho:hover .seta{transform:translateX(4px)}
+
+/* Sobre */
+.sobre-grid{display:grid;gap:32px}
+@media(min-width:900px){.sobre-grid{grid-template-columns:1fr 1fr;gap:64px;align-items:start}}
+.lista-info{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.lista-info li{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;background:#fff;border:1px solid var(--cor-borda);border-radius:14px}
+.lista-info svg{flex:none;width:24px;height:24px;color:var(--cor-marca);margin-top:2px}
+.lista-info strong{display:block;font-family:var(--fonte-titulo);font-weight:500}
+.lista-info span{color:var(--cor-texto-2);font-size:1rem}
+.ph{background:#FFF3C4;color:#5C4400;padding:0 4px;border-radius:4px;font-size:.92em}
+
+/* Cards de condições */
+.adulto{background:#fff}
+.infantil-sec{background:var(--cor-infantil)}
+.cards{display:grid;gap:16px;margin-top:32px;list-style:none;padding:0}
+@media(min-width:640px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{padding:24px;border-radius:var(--raio);background:var(--cor-fundo);border:1px solid var(--cor-borda);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.infantil-sec .card{background:#fff;border-color:#F1DCCB}
+.card:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+.card .ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--cor-marca-suave);color:var(--cor-marca);margin-bottom:16px;transition:transform .35s var(--ease)}
+.infantil-sec .card .ico{background:var(--cor-infantil);color:var(--cor-cta-escura)}
+.card:hover .ico{transform:rotate(-6deg) scale(1.06)}
+.card .ico svg{width:24px;height:24px}
+.card p{color:var(--cor-texto-2);margin:0;font-size:1rem}
+.fim-secao{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:36px}
+.fim-secao p{margin:0;color:var(--cor-texto-2)}
+
+/* Como funciona */
+.passos{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:16px;counter-reset:passo}
+@media(min-width:800px){.passos{grid-template-columns:repeat(3,1fr)}}
+.passo{position:relative;padding:28px 24px 24px;background:#fff;border-radius:var(--raio);border:1px solid var(--cor-borda)}
+.passo::before{counter-increment:passo;content:counter(passo);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--cor-marca);color:#fff;font-family:var(--fonte-titulo);font-weight:600;margin-bottom:14px}
+.passo p{color:var(--cor-texto-2);margin:0;font-size:1rem}
+
+/* Chamada final */
+.chamada{background:var(--cor-marca);color:#fff;border-radius:28px;padding:44px 24px;text-align:center;position:relative;overflow:hidden}
+@media(min-width:768px){.chamada{padding:64px 48px}}
+.chamada h2{color:#fff}
+.chamada p{color:#D7ECE9;max-width:560px;margin:0 auto 28px}
+.chamada::before,.chamada::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.07);animation:flutua 10s ease-in-out infinite}
+.chamada::before{width:260px;height:260px;left:-80px;top:-90px}
+.chamada::after{width:200px;height:200px;right:-60px;bottom:-80px;animation-delay:-5s}
+.chamada .btn-cta:focus-visible{outline-color:#fff}
+
+/* Rodapé */
+.rodape{padding:40px 0 120px;font-size:.98rem;color:var(--cor-texto-2)}
+@media(min-width:900px){.rodape{padding-bottom:110px}}
+.rodape .container{display:grid;gap:20px}
+@media(min-width:768px){.rodape .container{grid-template-columns:1.2fr 1fr 1fr}}
+.rodape strong{color:var(--cor-texto);font-family:var(--fonte-titulo);font-weight:500}
+.rodape a{display:inline-flex;align-items:center;min-height:44px}
+.rodape .aviso{grid-column:1/-1;font-size:.9rem;border-top:1px solid var(--cor-borda);padding-top:16px;margin:0}
+
+/* Botão fixo no celular */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;box-shadow:0 14px 30px -10px rgba(0,0,0,.35);transform:translateY(140%);transition:transform .4s var(--ease)}
+.fixo.mostrar{transform:none}
+@media(min-width:900px){.fixo{left:auto;right:24px;bottom:24px}}
+
+/* Animação de entrada (só com JS) */
+html.js .revela{opacity:0;transform:translateY(20px);transition:opacity .65s var(--ease),transform .65s var(--ease);transition-delay:calc(var(--i,0) * 85ms)}
+html.js .revela.visivel{opacity:1;transform:none}
+html.js .hero .entra{opacity:0;transform:translateY(16px);animation:entra .7s var(--ease) forwards;animation-delay:calc(var(--i,0) * 110ms + 80ms)}
+@keyframes entra{to{opacity:1;transform:none}}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .revela,html.js .hero .entra{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-whats" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  </defs>
+</svg>
+
+<header class="topo" id="topo">
+  <div class="container">
+    <a class="marca" href="#inicio" aria-label="Dra. Joyce, voltar ao início">
+      <strong>Dra. Joyce</strong>
+      <span>Neurologia adulto e infantil</span>
+    </a>
+    <nav class="menu" aria-label="Seções da página">
+      <a href="#atendimento">Atendimento</a>
+      <a href="#adultos">Adultos</a>
+      <a href="#criancas">Crianças</a>
+      <a href="#como-agendar">Como agendar</a>
+    </nav>
+    <a class="btn btn-cta js-whats" href="https://wa.me/?text=Ol%C3%A1%2C%20Dra.%20Joyce!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener noreferrer">
+      <svg aria-hidden="true"><use href="#i-whats"/></svg>Agendar
+    </a>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="rede" aria-hidden="true">
+      <svg viewBox="0 0 520 520" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M80 140 L210 90 L330 170 L450 110 M210 90 L240 260 L330 170 M240 260 L120 330 L80 140 M240 260 L380 330 L450 110 M120 330 L230 440 L380 330"/>
+        <g fill="currentColor" stroke="none">
+          <circle class="no" cx="80" cy="140" r="9"/><circle class="no" cx="210" cy="90" r="12"/>
+          <circle class="no" cx="330" cy="170" r="10"/><circle class="no" cx="450" cy="110" r="8"/>
+          <circle class="no" cx="240" cy="260" r="14"/><circle class="no" cx="120" cy="330" r="9"/>
+          <circle class="no" cx="380" cy="330" r="11"/><circle class="no" cx="230" cy="440" r="8"/>
+        </g>
+      </svg>
+    </div>
+    <div class="container hero-grid">
+      <div>
+        <span class="rotulo entra" style="--i:0">Neurologista · CRM <span class="ph">[PLACEHOLDER]</span></span>
+        <h1 class="entra" style="--i:1">Cuidado neurológico para você e para o seu filho, com tempo para ouvir.</h1>
+        <p class="apoio entra" style="--i:2">Consulta sem pressa, explicação clara e um plano de cuidado que a família entende. Do adulto com enxaqueca à criança em avaliação de desenvolvimento.</p>
+        <div class="hero-acoes entra" style="--i:3">
+          <a class="btn btn-cta btn-pulso js-whats" href="https://wa.me/?text=Ol%C3%A1%2C%20Dra.%20Joyce!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true"><use href="#i-whats"/></svg>Agendar consulta
+          </a>
+          <a class="btn btn-sec" href="#adultos">Ver o que eu atendo</a>
+        </div>
+        <ul class="selos entra" style="--i:4">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Adultos, crianças e adolescentes</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Agendamento pelo WhatsApp</li>
+        </ul>
+      </div>
+      <div class="foto entra" style="--i:2" role="img" aria-label="Espaço reservado para a foto da Dra. Joyce">
+        <span>[PLACEHOLDER: foto da Dra. Joyce]</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="caminhos">
+      <a class="caminho revela" href="#adultos">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg></span>
+        <span><strong>Para você</strong><small>Enxaqueca, tontura, convulsões, memória, tremores e sono</small></span>
+        <svg class="seta" aria-hidden="true"><use href="#i-seta"/></svg>
+      </a>
+      <a class="caminho infantil revela" href="#criancas" style="--i:1">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5s1.3 1.8 3.5 1.8 3.5-1.8 3.5-1.8"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></span>
+        <span><strong>Para o seu filho</strong><small>Autismo, TDAH, desenvolvimento, linguagem e TOD</small></span>
+        <svg class="seta" aria-hidden="true"><use href="#i-seta"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <section class="secao" id="atendimento">
+    <div class="container sobre-grid">
+      <div class="revela">
+        <span class="rotulo">Sobre o atendimento</span>
+        <h2>Uma consulta para entender a pessoa, não só o sintoma</h2>
+        <p>Sou a Dra. Joyce, neurologista. Atendo adultos, crianças e adolescentes, e acredito que um bom diagnóstico começa com uma boa conversa: sobre a história, a rotina e o que mais preocupa você ou a sua família.</p>
+        <p><span class="ph">[PLACEHOLDER: formação, residência, especializações e RQE]</span></p>
+      </div>
+      <ul class="lista-info">
+        <li class="revela" style="--i:0">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span><strong>Modalidade</strong><span class="ph">[PLACEHOLDER: presencial, online ou as duas]</span></span>
+        </li>
+        <li class="revela" style="--i:1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span><strong>Consulta com tempo</strong><span>Espaço para ouvir a história com calma e tirar as dúvidas da família.</span></span>
+        </li>
+        <li class="revela" style="--i:2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
+          <span><strong>O que levar</strong><span>Exames anteriores, receitas em uso e, para crianças, relatórios da escola ou de terapias.</span></span>
+        </li>
+        <li class="revela" style="--i:3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>
+          <span><strong>Convênios e valores</strong><span class="ph">[PLACEHOLDER: particular, convênios, reembolso]</span></span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao adulto" id="adultos">
+    <div class="container">
+      <div class="revela">
+        <span class="rotulo">Neurologia para adultos</span>
+        <h2>Quando os sintomas atrapalham o seu dia a dia</h2>
+        <p class="intro">Sintomas neurológicos costumam assustar. A consulta serve para investigar a causa com cuidado e montar um tratamento possível de seguir na sua rotina.</p>
+      </div>
+      <ul class="cards">
+        <li class="card revela" style="--i:0">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.3A7 7 0 1 1 15.7 8h1.8a4.5 4.5 0 0 1 .5 9"/><path d="m13 12-3 5h4l-3 5"/></svg></span>
+          <h3>Enxaqueca e dor de cabeça</h3>
+          <p>Crises frequentes, dor que não melhora com remédio comum ou que mudou de padrão.</p>
+        </li>
+        <li class="card revela" style="--i:1">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.5 0 4.9 1 6.7 2.7L21 8"/><path d="M21 3v5h-5"/></svg></span>
+          <h3>Tontura e vertigem</h3>
+          <p>Sensação de que tudo gira, desequilíbrio ou tontura que volta com frequência.</p>
+        </li>
+        <li class="card revela" style="--i:2">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg></span>
+          <h3>Convulsões e epilepsia</h3>
+          <p>Diagnóstico, ajuste de medicação e acompanhamento para mais segurança no dia a dia.</p>
+        </li>
+        <li class="card revela" style="--i:3">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2Z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7Z"/></svg></span>
+          <h3>Memória</h3>
+          <p>Esquecimentos que preocupam você ou a família, em qualquer idade.</p>
+        </li>
+        <li class="card revela" style="--i:4">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+          <h3>Tremores</h3>
+          <p>Tremor nas mãos, na cabeça ou na voz, e a avaliação do que pode estar por trás.</p>
+        </li>
+        <li class="card revela" style="--i:5">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+          <h3>Sono</h3>
+          <p>Insônia, sono que não descansa, sonolência durante o dia e outros distúrbios do sono.</p>
+        </li>
+      </ul>
+      <div class="fim-secao revela">
+        <a class="btn btn-cta js-whats" href="https://wa.me/?text=Ol%C3%A1%2C%20Dra.%20Joyce!%20Gostaria%20de%20agendar%20uma%20consulta%20para%20mim." target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true"><use href="#i-whats"/></svg>Agendar minha consulta
+        </a>
+        <p>Atendimento para maiores de 18 anos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao infantil-sec" id="criancas">
+    <div class="container">
+      <div class="revela">
+        <span class="rotulo">Neurologia infantil e desenvolvimento</span>
+        <h2>Para entender e acompanhar o desenvolvimento do seu filho</h2>
+        <p class="intro">Cada criança tem o seu tempo. Quando algo no comportamento, na fala ou na escola preocupa, uma avaliação cuidadosa ajuda a família a saber o que está acontecendo e quais são os próximos passos.</p>
+      </div>
+      <ul class="cards">
+        <li class="card revela" style="--i:0">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12c-2-2.7-6-2.7-6 0s4 2.7 6 0 6-2.7 6 0-4 2.7-6 0Z"/><circle cx="12" cy="12" r="10"/></svg></span>
+          <h3>Autismo (TEA)</h3>
+          <p>Avaliação diagnóstica e acompanhamento, em conjunto com a família e a equipe de terapias.</p>
+        </li>
+        <li class="card revela" style="--i:1">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
+          <h3>TDAH</h3>
+          <p>Desatenção, agitação e impulsividade que trazem prejuízo em casa ou na escola.</p>
+        </li>
+        <li class="card revela" style="--i:2">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span>
+          <h3>Desenvolvimento</h3>
+          <p>Atraso para sentar, andar ou brincar, e dúvidas sobre os marcos de cada idade.</p>
+        </li>
+        <li class="card revela" style="--i:3">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span>
+          <h3>Linguagem e fala</h3>
+          <p>Criança que fala pouco, troca sons ou tem dificuldade para se comunicar.</p>
+        </li>
+        <li class="card revela" style="--i:4">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></span>
+          <h3>TOD (Transtorno Opositor Desafiador)</h3>
+          <p>Birras intensas, desafio constante às regras e conflitos que desgastam a família.</p>
+        </li>
+      </ul>
+      <div class="fim-secao revela">
+        <a class="btn btn-cta js-whats" href="https://wa.me/?text=Ol%C3%A1%2C%20Dra.%20Joyce!%20Gostaria%20de%20agendar%20uma%20consulta%20para%20meu%20filho(a)." target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true"><use href="#i-whats"/></svg>Agendar para meu filho
+        </a>
+        <p>Faixa etária atendida: <span class="ph">[PLACEHOLDER]</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="como-agendar">
+    <div class="container">
+      <div class="revela">
+        <span class="rotulo">Como agendar</span>
+        <h2>Três passos até a consulta</h2>
+      </div>
+      <ol class="passos">
+        <li class="passo revela" style="--i:0">
+          <h3>Chame no WhatsApp</h3>
+          <p>Toque em "Agendar consulta" e envie a mensagem que já vem pronta.</p>
+        </li>
+        <li class="passo revela" style="--i:1">
+          <h3>Escolha o horário</h3>
+          <p>Você recebe os horários disponíveis e as orientações para o dia.</p>
+        </li>
+        <li class="passo revela" style="--i:2">
+          <h3>Venha para a consulta</h3>
+          <p>Traga exames e relatórios que tiver. O resto a gente conversa com calma.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="secao" style="padding-top:0" aria-labelledby="chamada-titulo">
+    <div class="container">
+      <div class="chamada revela">
+        <h2 id="chamada-titulo">Vamos cuidar disso juntos?</h2>
+        <p>Agende a sua consulta ou a do seu filho. A resposta chega pelo WhatsApp.</p>
+        <a class="btn btn-cta btn-pulso js-whats" href="https://wa.me/?text=Ol%C3%A1%2C%20Dra.%20Joyce!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true"><use href="#i-whats"/></svg>Agendar consulta
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="container">
+    <div>
+      <strong>Dra. Joyce</strong><br>
+      Neurologista · CRM <span class="ph">[PLACEHOLDER]</span> · RQE <span class="ph">[PLACEHOLDER]</span>
+    </div>
+    <div>
+      <strong>Onde atendo</strong><br>
+      <span class="ph">[PLACEHOLDER: endereço e/ou atendimento online]</span>
+    </div>
+    <div>
+      <strong>Contato</strong><br>
+      <a class="js-whats" href="https://wa.me/?text=Ol%C3%A1%2C%20Dra.%20Joyce!" target="_blank" rel="noopener noreferrer">WhatsApp</a><br>
+      Instagram <span class="ph">[PLACEHOLDER]</span>
+    </div>
+    <p class="aviso">As informações desta página são educativas e não substituem a consulta médica. Em caso de crise convulsiva prolongada ou sintoma súbito e grave, procure um pronto-socorro.</p>
+  </div>
+</footer>
+
+<a class="btn btn-cta fixo js-whats" id="fixo" href="https://wa.me/?text=Ol%C3%A1%2C%20Dra.%20Joyce!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener noreferrer">
+  <svg aria-hidden="true"><use href="#i-whats"/></svg>Agendar consulta
+</a>
+
+<script>
+(function(){
+  // Número do WhatsApp: só dígitos, com 55 + DDD. Vazio = abre o WhatsApp para escolher o contato.
+  var WHATSAPP = '';
+  if (WHATSAPP) {
+    document.querySelectorAll('.js-whats').forEach(function(a){
+      a.href = a.href.replace('https://wa.me/?', 'https://wa.me/' + WHATSAPP + '?');
+    });
+  }
+
+  var topo = document.getElementById('topo');
+  var fixo = document.getElementById('fixo');
+  var hero = document.querySelector('.hero');
+  function aoRolar(){
+    topo.classList.toggle('rolou', window.scrollY > 8);
+    fixo.classList.toggle('mostrar', window.scrollY > hero.offsetHeight * 0.6);
+  }
+  window.addEventListener('scroll', aoRolar, {passive:true});
+  aoRolar();
+
+  var itens = document.querySelectorAll('.revela');
+  if (!('IntersectionObserver' in window)) {
+    itens.forEach(function(el){ el.classList.add('visivel'); });
+    return;
+  }
+  var obs = new IntersectionObserver(function(entradas){
+    entradas.forEach(function(e){
+      if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); }
+    });
+  }, {rootMargin:'0px 0px -8% 0px', threshold:0.12});
+  itens.forEach(function(el){ obs.observe(el); });
+})();
+</script>
+</body>
+</html>
